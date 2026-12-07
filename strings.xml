@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ChargeGuard</string>
+    <string name="widget_desc">Battery level, status and selected readings</string>
+    <string name="fgs_reason">Monitors charger connection to show the charging display, keep the status notification and refresh widgets</string>
+</resources>
